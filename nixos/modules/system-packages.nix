@@ -4,8 +4,14 @@
     git
     #kitty
     msedit
+    micro-with-wl-clipboard
+    htop
+    jq
     ripgrep
     libnotify
+    just
+    just-formatter
+    just-lsp
     nixd # needed for Zed lsp
     nil # needed for Zed lsp
     lua-language-server # needed for Zed lsp
