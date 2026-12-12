@@ -5,7 +5,7 @@
     #kitty
     msedit
     micro-with-wl-clipboard
-    htop
+    btop
     jq
     ripgrep
     libnotify
